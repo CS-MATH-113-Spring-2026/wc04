@@ -1,0 +1,87 @@
+\documentclass[a4paper]{exam}
+
+\usepackage{amsmath,amssymb, amsthm}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{titling}
+\usepackage{forest}
+
+\usepackage{mdframed}
+
+\usepackage{xcolor}
+
+
+% Header and footer.
+\pagestyle{headandfoot}
+\runningheadrule
+\runningfootrule
+\runningheader{CS/MATH 113, SPRING 2026}{WC 04: Rules of inference}{\theauthor}
+\runningfooter{}{Page \thepage\ of \numpages}{}
+\firstpageheader{}{}{}
+
+% \printanswers %Uncomment this line
+
+\title{Weekly Challenge 04: Rules of inference}
+\author{Blingblong} % <=== replace with your name student ID, e.g. Blingblong (xy012345)
+\date{CS/MATH 113 Discrete Mathematics\\Habib University\\Spring 2026}
+
+\qformat{{\large\bf \thequestion. \thequestiontitle}\hfill}
+\boxedpoints
+
+\begin{document}
+\maketitle
+
+
+\begin{questions}
+    \titledquestion{The Among Us Lobby Incident}
+    A popular Among Us lobby experiences a strange incident during a late-night game session. A crewmate might be glitching, playing badly, or sabotaging the game. The following facts are known.
+
+    \begin{figure}[ht!]
+    \centering
+    \includegraphics[width=0.7\linewidth]{AmongUs.jpg}
+    \end{figure}
+
+    \begin{itemize}
+        \item If the crewmate has a game glitch, then they see incorrect visuals.
+        \item If the crewmate sees incorrect visuals, then they rage-quit the game or call an emergency meeting.
+        \item If the crewmate calls an emergency meeting, then they are kicked from the lobby.
+        \item If the crewmate is kicked from the lobby, then they are not in the game.
+        \item The crewmate is still in the game.
+        \item Either the crewmate has a game glitch or they are intentionally trolling.
+        \item If the crewmate is intentionally trolling, then they do something sus.
+        \item If the crewmate does something sus, then they rage-quit.
+        \item If the crewmate rage-quits the game, then they are no longer in the game
+    \end{itemize}
+
+    \vspace{0.25cm}
+
+    \begin{parts}
+
+        \part Prove that the crewmate was intentionally trolling and did not have a game glitch. 
+
+        \begin{solution}
+            % Enter solution here
+        \end{solution}
+
+        \part \textbf{BONUS QUESTION \\
+        Instructions for attempting question: \\
+        If you are able to solve the following question, you may present your proof to any RA for the course for possibly some extra credit marks. This will be dependant on how well written your proof is, and how good your explanation is. If a proof is presented that is plagiarized, looked up from the internet or created, solved or typed using AI, it will result in deduction from your actual weekly challenge grade. Do note that a wrong proof that is completely done by yourself with no assistance and no plagiarism, if presented will not result in a deduction, but a plagiarized proof, no matter how good it is, will.} \\
+
+        Your friend, who was in the lobby that night, claims that he knows through some intuition that the said crew mate did not rage-quit the game. \\
+        Explain based on the rules of inference, why you know that your friend's intuition is not correct.
+
+        \begin{solution}
+            % Enter solution here
+        \end{solution}
+
+    \end{parts}
+
+      
+\end{questions}
+\end{document}
+
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: t
+%%% End:
